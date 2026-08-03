@@ -1,0 +1,6 @@
+crewai[tools,litellm]
+youtube-transcript-api
+python-dotenv
+gtts
+streamlit
+notebook
