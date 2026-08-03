@@ -40,8 +40,8 @@ your-project-folder/
 ## 1. Get the code
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/Navin45Angel/CrewAI_2.0-Youtube-Summary.git
+cd CrewAI_2.0-Youtube-Summary
 ```
 
 ## 2. Install Python
