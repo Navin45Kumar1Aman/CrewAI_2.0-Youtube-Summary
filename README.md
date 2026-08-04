@@ -107,12 +107,12 @@ Copy the template and fill in your key:
 
 **Windows (Command Prompt)**
 ```cmd
-copy .env.example .env
+copy env.example .env
 ```
 
 **macOS/Linux**
 ```bash
-cp .env.example .env
+cp env.example .env
 ```
 
 Then open `.env` in a plain text editor (VS Code, nano, etc. — **not** Notepad, see warning below) and set:
